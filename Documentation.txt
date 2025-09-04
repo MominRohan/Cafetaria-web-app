@@ -1,0 +1,70 @@
+Libraries:
+
+1-Django- Django framework is used to manage backend of the web application, Django provides an abstract layer(the "models.py") for structuring and manipulating the data of your web app.
+
+Model:
+directoryname/
+    manage.py
+    cafetaria_project/
+        __init__.py
+        settings.py
+        urls.py
+        asgi.py
+        wsgi.py
+
+manage.py:
+A command-line utility that lets you interact with the Django project.
+
+cafeteria_project:
+The main project directory.
+
+__init__.py:
+An empty file that tells python that this directory should be considered a python package.
+
+settings.py:
+Configuration for the project, using Django, we have to tell it which settings we’re using. we can use the default settings which comes with Django. 
+
+urls.py:
+This module is pure Python code and is a mapping between URL path expressions to Python functions, It handles the requests app users make.
+For example when user requests the about page one of the URL patterns matches, Django imports and calls the given view, which is a Python function (or a class-based view).
+
+asgi.py:
+It is advance version of WSGI, ASGI stands for Asynchronous Server Gateway Interface, it provides a standard interface between async-capable Python web servers, frameworks, and applications. It establishes the connection between the web application and web server such as MySQL or Pymongo.
+
+wsgi.py:
+Django’s primary deployment platform is WSGI, the Python standard for web servers and applications, its just an old model of ASGI.
+
+------------------------------------------------------------------
+
+2-Channels:
+
+The "channels" library in Python, typically used within the Django framework, is primarily designed to enable real-time communication features in web applications by handling protocols like WebSockets, allowing you to build features like live chat, notifications, and other applications requiring persistent connections beyond standard HTTP requests. It extends Django capabilities.
+       Channels is a project that takes Django and extends its abilities beyond HTTP - to handle WebSockets, chat protocols, IoT protocols, and more. It’s built on a Python specification called ASGI. Django still handles traditional HTTP, Channels gives you the choice to handle other connections in either a synchronous or asynchronous style.
+       
+----------------------------------------------------------------------
+
+3- MySQL:
+
+MySQL library in python usually referred as connector between MySQL  database and python application. The main functions of MySQL library are (Create, Read, Update, Delete) which are used to manipulate the data in the database.
+
+------------------------------------------------------------------------
+
+4- MySQLclient:
+
+"mysqlclient" is typically used in the context of Python, referring to the Python module that interacts with the MySQL database, essentially providing a higher-level interface to connect to MySQL in Python. 
+
+-------------------------------------------------------------------------
+
+5-Pillow:
+
+The Pillow library in Python is primarily used for image manipulation and processing, allowing to open, edit, and save images in various formats by performing operations like resizing, cropping, rotating, applying filters, and converting between different image types. 
+
+-------------------------------------------------------------------------
+
+
+
+
+
+
+
+
